@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+    <sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability display_value="IPInfo Spoke Audience">3f6d7a11c309b21002bbf8cc0501315a</applicability>
+        <list display_value="Closed">3b6d7a11c309b21002bbf8cc050131aa</list>
+        <order>0</order>
+        <sys_class_name>sys_ux_applicability_m2m_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-05 21:03:59</sys_created_on>
+        <sys_id>7f6d7a11c309b21002bbf8cc050131ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="IPInfo Spoke" source="x_1861813_ipinfo_0">976d3a11c309b21002bbf8cc05013127</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IPInfo Spoke">976d3a11c309b21002bbf8cc05013127</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_list_7f6d7a11c309b21002bbf8cc050131ad</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-05 21:03:59</sys_updated_on>
+    </sys_ux_applicability_m2m_list>
+</record_update>
